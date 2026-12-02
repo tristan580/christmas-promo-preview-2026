@@ -190,3 +190,25 @@ details.q .aa a{color:var(--blue);text-decoration:underline;text-underline-offse
  .sale{padding:32px 18px 26px;border-radius:22px}
  details.q{padding:16px 18px}
 }
+
+/* ===== banner color options (?banner=navy|blue|evergreen) ===== */
+html[data-banner=blue] .xbar{background:radial-gradient(520px 130px at 0% 0%,rgba(255,255,255,.16),transparent 70%),radial-gradient(520px 130px at 100% 100%,rgba(20,44,60,.28),transparent 70%),#066ebf;color:#fff}
+html[data-banner=evergreen] .xbar{background:radial-gradient(520px 130px at 0% 0%,rgba(80,170,130,.30),transparent 70%),radial-gradient(520px 130px at 100% 100%,rgba(6,24,18,.45),transparent 70%),#133a2c;color:#fff}
+html[data-banner=blue] .xbar .ic,html[data-banner=evergreen] .xbar .ic{stroke:#fff}
+html[data-banner=blue] .xbtn,html[data-banner=evergreen] .xbtn{background:#fff}
+html[data-banner=blue] .xbtn{color:#066ebf}
+html[data-banner=evergreen] .xbtn{color:#133a2c}
+html[data-banner=blue] .xbtn:hover,html[data-banner=evergreen] .xbtn:hover{background:#f1f5f9}
+html[data-banner=blue] .xbtn:focus-visible,html[data-banner=evergreen] .xbtn:focus-visible{outline-color:#fff}
+.pv .bsw i{font-style:normal;color:#9fb3c2;align-self:center;margin-right:2px}
+.pv .bsw a[data-b=blue]{border-color:#4aa3e6}.pv .bsw a[data-b=evergreen]{border-color:#4fae8a}
+.pv{z-index:1000;transform:translateZ(0);isolation:isolate}
+.pv .ctl{white-space:nowrap}.pv .ctl a{white-space:nowrap;flex:none}
+.pv>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:760px){
+ .pv{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 12px 10px}
+ .pv>span:first-child{flex:1 0 100%;white-space:normal}
+ .pv .ctl{align-self:auto;margin-top:0;flex:1 0 100%;flex-wrap:nowrap;gap:6px}
+ .pv .bsw a,.pv .ctl a{padding:5px 10px}
+ body{padding-bottom:128px}
+}
