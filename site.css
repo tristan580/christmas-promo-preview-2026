@@ -61,27 +61,29 @@ img{max-width:100%}
 .phero p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.45;max-width:640px;margin-left:auto;margin-right:auto}
 /* ===== December sale section ===== */
 .sale{margin-top:32px;position:relative;background:radial-gradient(620px 320px at 100% 0%,rgba(6,110,191,.55),transparent 70%),radial-gradient(420px 260px at 0% 100%,rgba(6,110,191,.28),transparent 70%),var(--navy);color:var(--cream);border-radius:28px;padding:56px 48px 36px;box-shadow:0 30px 60px -28px rgba(20,44,60,.55)}
-.sale h2{font-size:clamp(30px,4.4vw,46px);font-weight:600;letter-spacing:-.035em;line-height:1.08;max-width:780px}
+.sale h2{max-width:980px;margin-bottom:0;font-size:clamp(30px,4.4vw,46px);font-weight:600;letter-spacing:-.035em;line-height:1.08;max-width:780px}
 .sale .subh{margin-top:16px;font-size:17px;line-height:26px;color:rgba(248,247,244,.76);max-width:720px}
-.tbl{margin-top:40px;display:grid;grid-template-columns:148px repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.rowtitle{margin-top:36px;font-size:20px;font-weight:600;letter-spacing:-.015em}.rowtitle span{font-size:15px;font-weight:500;color:rgba(248,247,244,.7);margin-left:6px}
+.tbl{margin-top:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.addon{margin-top:22px;font-size:17px;font-weight:600;color:var(--cream)}
 .colh{padding:6px 4px 2px;font-size:14px;font-weight:600;line-height:1.25;display:flex;flex-direction:column;justify-content:flex-end}
 .colh small{display:block;font-size:12px;font-weight:500;color:rgba(248,247,244,.62);margin-top:2px}
 .colh.best{position:relative}
 .bv{display:inline-flex;align-self:flex-start;background:var(--cream);color:var(--blue);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-bottom:6px}
 .rowh{display:flex;align-items:center;font-size:17px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
-.cell{border:1px solid rgba(248,247,244,.18);background:rgba(248,247,244,.06);border-radius:16px;padding:16px 14px 14px;display:flex;flex-direction:column;gap:6px;min-height:132px}
+.cell{border:1px solid rgba(248,247,244,.18);background:rgba(248,247,244,.06);border-radius:18px;padding:22px 20px 20px;display:flex;flex-direction:column;gap:8px;min-height:168px}
 .cell .l,.cell .r{display:contents}
 .cell .opt{display:none}
-.cell .off{order:1;align-self:flex-start;background:rgba(248,247,244,.14);color:var(--cream);font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px}
-.cell .was{order:2;font-size:13px;color:rgba(248,247,244,.55);text-decoration:line-through;text-decoration-thickness:1.5px}
-.cell .now{order:3;font-size:24px;font-weight:700;letter-spacing:-.03em;line-height:1.1;white-space:nowrap}
+.cell .off{order:1;align-self:flex-start;background:rgba(248,247,244,.14);color:var(--cream);font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px}
+.cell .was{order:2;font-size:14px;color:rgba(248,247,244,.55);text-decoration:line-through;text-decoration-thickness:1.5px}
+.cell .now{order:3;font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1.1;white-space:nowrap}
 .cell .now small{font-size:14px;font-weight:600;letter-spacing:0;opacity:.85}
-.cell .tot{order:4;font-size:13px;color:rgba(248,247,244,.72);font-weight:500;min-height:18px}
+.cell .tot{order:4;font-size:15px;color:rgba(248,247,244,.72);font-weight:500;min-height:18px}
 .cell.best{background:var(--blue);border-color:rgba(255,255,255,.45);box-shadow:0 14px 34px -12px rgba(0,0,0,.45)}
 .cell.best .off{background:var(--cream);color:var(--blue)}
 .cell.best .was{color:rgba(255,255,255,.7)}
 .cell.best .tot{color:rgba(255,255,255,.9)}
-.checks{list-style:none;margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px}
+.checks{list-style:none;margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px}
 .checks li{display:flex;gap:10px;font-size:15px;line-height:1.45;color:var(--cream)}
 .checks svg{flex:none;width:20px;height:20px;margin-top:1px;fill:none;stroke:#7fc0f5;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .cta-row{margin-top:32px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
@@ -143,14 +145,16 @@ details.q .aa a{color:var(--blue);text-decoration:underline;text-underline-offse
 .pv a{color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:7px;padding:5px 11px}
 .pv a.cur{background:var(--cream);color:var(--navy)}
 /* ===== expiry ===== */
-.sale-over .xbar,.sale-over .sale{display:none!important}
-.sale-over .ai-fallback{display:block}
+.sale-off .xbar,.sale-off .sale{display:none!important}
+.sale-off .ai-fallback{display:block}
 /* ===== responsive ===== */
 @media (max-width:1020px){
+ .cell .now{font-size:26px}
+ .cell .tot{font-size:14px}
  .tbl{grid-template-columns:1fr;gap:10px}
- .colh,.tbl .corner{display:none}
- .rowh{font-size:20px;margin-top:14px}.rowh.first{margin-top:0}
- .cell{min-height:0;flex-direction:row;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px}
+ .colh{display:none}
+ .rowtitle span{display:block;margin:2px 0 0}
+ .cell{min-height:0;flex-direction:row;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;border-radius:16px}
  .cell .l,.cell .r{display:flex;flex-direction:column}
  .cell .l{gap:2px;min-width:0}
  .cell .r{align-items:flex-end;gap:4px;text-align:right}
