@@ -16,7 +16,9 @@ img{max-width:100%}
 @keyframes fall{from{transform:translate3d(0,-24px,0)}to{transform:translate3d(var(--dx,0px),calc(100cqh + 24px),0)}}
 @keyframes sway{from{transform:translateX(calc(var(--a) * -1)) rotate(calc(var(--r) * -1))}to{transform:translateX(var(--a)) rotate(var(--r))}}
 @media (prefers-reduced-motion:reduce){.snowclip{display:none}}
-@media (max-width:760px){.topwrap .snowclip .f{left:var(--xm);width:min(var(--s),15px);height:min(var(--s),15px)}}
+@keyframes fall-m{from{transform:translate3d(0,-24px,0)}to{transform:translate3d(0,calc(100cqh + 24px),0)}}
+@keyframes sway-m{from{transform:translateX(-2px) rotate(calc(var(--r) * -1))}to{transform:translateX(2px) rotate(var(--r))}}
+@media (max-width:760px){.topwrap .snowclip .f{left:var(--xm);width:min(var(--s),11px);height:min(var(--s),11px)}.topwrap .snowclip .f i{animation-name:sway-m}.topwrap .snowclip .f{animation-name:fall-m}}
 /* ===== site-wide banner ===== */
 .xbar{position:relative;background:radial-gradient(500px 120px at 0% 0%,rgba(6,110,191,.55),transparent 70%),radial-gradient(500px 120px at 100% 100%,rgba(6,110,191,.35),transparent 70%),var(--navy);color:var(--cream);overflow:hidden;z-index:5}
 .xbar .snowclip{--c:#e9f2fa}
@@ -229,3 +231,11 @@ html[data-banner=blue] .xbtn:focus-visible,html[data-banner=evergreen] .xbtn:foc
  .pv .bsw a,.pv .ctl a{padding:5px 10px}
  body{padding-bottom:128px}
 }
+
+/* ===== link polish ===== */
+.seg a{padding:5px 18px;border-radius:7px;color:var(--muted)}.seg a:hover{color:var(--ink)}
+.cta a.b{text-decoration:none}.cta a.b:hover{filter:brightness(1.07)}
+.cta .o a{color:var(--blue);font-weight:600}.cta .o a:hover{text-decoration:underline}
+.cta-note a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+a.c:hover{filter:brightness(1.07)}
+.sel{cursor:default}
