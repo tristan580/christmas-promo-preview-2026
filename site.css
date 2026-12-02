@@ -60,7 +60,7 @@ img{max-width:100%}
 .phero h1{font-size:clamp(34px,5.4vw,56px);font-weight:600;letter-spacing:-.04em;line-height:1.1;max-width:800px;margin:0 auto}
 .phero p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.45;max-width:640px;margin-left:auto;margin-right:auto}
 /* ===== December sale section ===== */
-.sale{position:relative;background:radial-gradient(620px 320px at 100% 0%,rgba(6,110,191,.55),transparent 70%),radial-gradient(420px 260px at 0% 100%,rgba(6,110,191,.28),transparent 70%),var(--navy);color:var(--cream);border-radius:28px;padding:56px 48px 36px;box-shadow:0 30px 60px -28px rgba(20,44,60,.55)}
+.sale{margin-top:32px;position:relative;background:radial-gradient(620px 320px at 100% 0%,rgba(6,110,191,.55),transparent 70%),radial-gradient(420px 260px at 0% 100%,rgba(6,110,191,.28),transparent 70%),var(--navy);color:var(--cream);border-radius:28px;padding:56px 48px 36px;box-shadow:0 30px 60px -28px rgba(20,44,60,.55)}
 .sale h2{font-size:clamp(30px,4.4vw,46px);font-weight:600;letter-spacing:-.035em;line-height:1.08;max-width:780px}
 .sale .subh{margin-top:16px;font-size:17px;line-height:26px;color:rgba(248,247,244,.76);max-width:720px}
 .tbl{margin-top:40px;display:grid;grid-template-columns:148px repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
