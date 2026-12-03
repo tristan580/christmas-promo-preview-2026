@@ -239,3 +239,87 @@ html[data-banner=blue] .xbtn:focus-visible,html[data-banner=evergreen] .xbtn:foc
 .cta-note a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 a.c:hover{filter:brightness(1.07)}
 .sel{cursor:default}
+
+/* ===== design-token alignment with live buzz.ai (type scale, geometry, components) =====
+   Live tokens (measured via computed CSS on buzz.ai/ and /pricing/, Dec 2026):
+   Inter 400/500/600 (+700); body 16/24; heading-01 56/64 600 -0.04em (mobile 40/44); heading-02 40/48 600 -0.03em;
+   card title 24/32 600 -0.03em; subheading-01 21/28 500 -0.02em; body-l 17/24 -0.02em; body-m 14/20 -0.01em; body-s 13/18 -0.01em;
+   control-m 14/20 500 -0.01em; control-l 15/20 500; header 88px, container padding 0 80px (16px mobile);
+   buttons 40px tall, radius 8, padding 10px 20px; cards radius 16, border 1px #f2f2f2, padding 24, no shadow;
+   segmented control #f3f4f6 r8 pad 2, active white r6 shadow 0 1px 2px rgba(0,0,0,.05); FAQ rows: 1px #e5e7eb bottom hairline, 16px 0 padding.
+   The sale palette (navy #142c3c / Buzz blue #066ebf / cream #f8f7f4, banner colour options) is intentionally the approved Christmas theme. */
+body{line-height:24px}
+.hdr{height:88px;max-width:none;padding:0 80px}
+.hdr img{height:40px}
+.nav{font-size:14px;line-height:20px;letter-spacing:-.01em}
+.btn{height:40px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;letter-spacing:-.01em;font-weight:500}
+.mlink{font-size:14px;letter-spacing:-.01em}
+.xbar-in{letter-spacing:-.01em;font-weight:500}
+.xbtn{font-weight:500;letter-spacing:-.01em;font-size:13px}
+.hero h1{font-size:56px;line-height:64px;letter-spacing:-.04em}
+.hero .sub{font-size:19px;line-height:26px;font-weight:500;letter-spacing:-.02em;max-width:720px}
+.hero .mini{font-size:14px;line-height:20px;letter-spacing:-.01em}
+.free{font-size:14px;line-height:20px;letter-spacing:-.01em}
+.chips span{font-size:13px;line-height:18px;font-weight:500;letter-spacing:-.01em;padding:6px 12px;color:var(--muted)}
+.prompt .hd{font-size:13px;font-weight:500;letter-spacing:-.01em}
+.prompt .p2{letter-spacing:-.01em}
+.prompt .c{height:40px;padding:0 20px;border-radius:8px;font-size:14px;font-weight:500;letter-spacing:-.01em}
+.phero h1{font-size:56px;line-height:64px;letter-spacing:-.04em;max-width:800px}
+.phero p{font-size:21px;line-height:28px;font-weight:500;letter-spacing:-.02em;max-width:774px}
+.seg{background:#f3f4f6;border-radius:8px;padding:2px;font-size:14px;font-weight:500;letter-spacing:-.01em;line-height:20px}
+.seg span,.seg a{padding:4px 16px;border-radius:6px}
+.seg span.on{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.bill{font-size:14px;letter-spacing:-.01em}
+.card{border-radius:16px;border:1px solid #f2f2f2;padding:24px;box-shadow:none}
+.card h3{font-size:24px;line-height:32px;letter-spacing:-.03em;font-weight:600}
+.card .desc{font-size:14px;line-height:20px;letter-spacing:-.01em;min-height:0}
+.card .desc{min-height:40px}
+.price{font-size:40px;line-height:48px;letter-spacing:-.03em}
+.price small{font-size:14px;letter-spacing:-.01em}
+.per{font-size:14px;line-height:20px;letter-spacing:-.01em;margin-top:4px}
+.ann{font-size:13px;letter-spacing:-.01em;border-radius:8px}
+.sel{height:42px;border-radius:8px;font-size:14px;letter-spacing:-.01em}
+.feat{margin-top:20px}
+.feat li{font-size:15px;line-height:20px;letter-spacing:-.02em;padding:0;border-bottom:0;gap:10px;align-items:flex-start}
+.feat li+li{margin-top:8px}
+#enterprise .feat{flex:0 0 auto}
+#enterprise .feat li{flex:0 0 auto;max-height:none}
+.feat svg{margin-top:2px}
+.ask{font-size:13px;line-height:18px;letter-spacing:-.01em;border-radius:12px}
+.cta .b{height:40px;border-radius:8px;font-size:14px;font-weight:500;letter-spacing:-.01em}
+.cta .o{font-size:15px;letter-spacing:-.015em}
+.cta .o a{font-weight:500}
+.faq{max-width:800px;padding:72px 24px 40px}
+.faq h2{font-size:40px;line-height:48px;letter-spacing:-.03em}
+details.q{border:0;border-bottom:1px solid #e5e7eb;border-radius:0;box-shadow:none;background:transparent;padding:16px 0;margin-bottom:0}
+details.q summary{font-size:17px;line-height:24px;font-weight:500;letter-spacing:-.02em}
+details.q .aa{font-size:14px;line-height:20px;letter-spacing:-.01em;margin-top:8px;padding-right:32px}
+/* sale card */
+.eyebrow{letter-spacing:.09em}
+.sale h2{font-size:40px;line-height:48px;letter-spacing:-.03em}
+.rowtitle{font-size:19px;letter-spacing:-.02em}
+.rowtitle span{font-size:15px;letter-spacing:-.02em}
+.addon{font-size:17px;letter-spacing:-.02em}
+.checks li{font-size:15px;line-height:20px;letter-spacing:-.02em;text-wrap:pretty}
+.checks li span{text-wrap:pretty}
+.checks svg{margin-top:0}
+.cta-big{height:40px;padding:0 24px;border-radius:8px;font-size:15px;font-weight:500;letter-spacing:-.015em}
+.cta-note{font-size:14px;line-height:20px;letter-spacing:-.01em}
+.fine{font-size:13px;line-height:20px;letter-spacing:-.01em}
+.cell .opt{letter-spacing:-.01em}
+.cell .off{letter-spacing:-.01em}
+.cell .was{letter-spacing:-.01em}
+.cell .tot{letter-spacing:-.015em}
+@media (max-width:1020px){.sale h2{font-size:34px;line-height:40px}}
+@media (max-width:760px){
+ .hdr{height:88px;padding:0 16px}
+ .btn{padding:0 12px}
+ .hero h1,.phero h1{font-size:clamp(32px,10vw,40px);line-height:1.1}
+ .hero .sub{font-size:16px;line-height:20px;letter-spacing:-.02em}
+ .phero p{font-size:16px;line-height:20px;letter-spacing:-.02em}
+ .phero{padding:20px 16px 40px}
+ .faq h2{font-size:40px}
+ details.q summary{font-size:16px;line-height:22px;letter-spacing:-.02em}
+ .sale h2{font-size:30px;line-height:34px}
+ .card{padding:24px}
+}
